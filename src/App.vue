@@ -251,7 +251,7 @@ onMounted(() => {
           <div class="card-header">
             <div>
               <h2>Main floor plan</h2>
-              <p>Editor from @meeek/indoor-map-editor, bound to this job.</p>
+              <p>Editor from @meeek/indoor-map-editor, bound to this job. Main labels translated for evaluation.</p>
             </div>
             <div class="actions">
               <button type="button" @click="previewVisible = true">Preview</button>

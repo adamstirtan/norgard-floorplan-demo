@@ -344,3 +344,156 @@ h1 {
     height: 620px;
   }
 }
+
+.editor-toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.editor-toolbar button,
+.opening-row button,
+.preview-header button {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 999px;
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+.editor-toolbar span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.floor-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+  touch-action: none;
+  user-select: none;
+}
+
+.room-rect {
+  cursor: grab;
+}
+
+.room-rect:active {
+  cursor: grabbing;
+}
+
+.resize-handle {
+  cursor: nwse-resize;
+}
+
+.room-name {
+  fill: #172033;
+  font-size: 17px;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+.room-dims {
+  fill: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.dim-label {
+  fill: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.form-grid label,
+.opening-row label {
+  display: grid;
+  gap: 4px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-grid input,
+.form-grid select,
+.opening-row input,
+.opening-row select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 8px 9px;
+  color: #172033;
+  background: #ffffff;
+}
+
+.rail-card h3 {
+  margin: 18px 0 10px;
+  font-size: 16px;
+}
+
+.opening-list {
+  display: grid;
+  gap: 10px;
+}
+
+.opening-row {
+  display: grid;
+  grid-template-columns: 64px 1fr 1fr 1fr auto;
+  gap: 8px;
+  align-items: end;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  background: #f8fafc;
+}
+
+.scope-row {
+  cursor: pointer;
+}
+
+.preview-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.62);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  z-index: 50;
+}
+
+.preview-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  max-width: min(1100px, 96vw);
+  max-height: 92vh;
+  overflow: auto;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.preview-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}

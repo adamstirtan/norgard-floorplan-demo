@@ -9,7 +9,6 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "@meeek/indoor-map-editor": "^1.0.3",
     "vue": "^3.5.0"
   },
   "devDependencies": {
